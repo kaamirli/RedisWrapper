@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<Version>1.0.0</Version>
+		<Authors>
+			<Author>KAAMIRLI</Author>
+		</Authors>
+		<Description>
+			A simple wrapper for StackExchange.Redis library to simplify Redis operations in .NET applications.
+		</Description>
+	</PropertyGroup>
+	<ItemGroup>
+		<PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.9" />
+		<PackageReference Include="StackExchange.Redis" Version="3.0.17" />
+	</ItemGroup>
+</Project>
