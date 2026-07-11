@@ -3,13 +3,15 @@
 		<TargetFramework>net8.0</TargetFramework>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>enable</Nullable>
+		<PackageId>Custom.RedisWrapper</PackageId>
 		<Version>1.0.0</Version>
 		<Authors>
 			<Author>KAAMIRLI</Author>
 		</Authors>
 		<Description>
-			A simple wrapper for StackExchange.Redis library to simplify Redis operations in .NET applications.
+			A generic, high-performance Redis cache wrapper using StackExchange.Redis.
 		</Description>
+		<RepositoryUrl>https://github.com/kaamirli/RedisWrapper</RepositoryUrl>
 	</PropertyGroup>
 	<ItemGroup>
 		<PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.9" />
